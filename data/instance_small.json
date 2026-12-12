@@ -1,0 +1,114 @@
+{
+  "name": "small",
+  "horizon": 3,
+  "seed": 19,
+  "tou": [
+    0.6592,
+    0.6866,
+    0.6772
+  ],
+  "nodes": [
+    {
+      "id": "M1",
+      "gpus": 2,
+      "memory_gb": 80,
+      "avail_start": 0,
+      "avail_end": 2,
+      "p_idle_kw": 1.0,
+      "p_gpu_kw": 0.35,
+      "price_base": 0.9
+    },
+    {
+      "id": "M2",
+      "gpus": 1,
+      "memory_gb": 80,
+      "avail_start": 0,
+      "avail_end": 2,
+      "p_idle_kw": 1.1,
+      "p_gpu_kw": 0.4,
+      "price_base": 0.84
+    }
+  ],
+  "tasks": [
+    {
+      "id": "S01",
+      "release": 1,
+      "deadline": 1,
+      "duration": 1,
+      "gpus": 1,
+      "memory_gb": 20,
+      "priority": 5,
+      "tier": 3
+    },
+    {
+      "id": "S02",
+      "release": 1,
+      "deadline": 1,
+      "duration": 1,
+      "gpus": 1,
+      "memory_gb": 20,
+      "priority": 1,
+      "tier": 1
+    },
+    {
+      "id": "S03",
+      "release": 1,
+      "deadline": 1,
+      "duration": 1,
+      "gpus": 1,
+      "memory_gb": 20,
+      "priority": 3,
+      "tier": 2
+    },
+    {
+      "id": "S04",
+      "release": 2,
+      "deadline": 2,
+      "duration": 1,
+      "gpus": 1,
+      "memory_gb": 20,
+      "priority": 3,
+      "tier": 2
+    },
+    {
+      "id": "S05",
+      "release": 2,
+      "deadline": 2,
+      "duration": 1,
+      "gpus": 1,
+      "memory_gb": 20,
+      "priority": 1,
+      "tier": 1
+    },
+    {
+      "id": "S06",
+      "release": 1,
+      "deadline": 2,
+      "duration": 1,
+      "gpus": 1,
+      "memory_gb": 20,
+      "priority": 5,
+      "tier": 3
+    },
+    {
+      "id": "S07",
+      "release": 2,
+      "deadline": 2,
+      "duration": 1,
+      "gpus": 1,
+      "memory_gb": 20,
+      "priority": 3,
+      "tier": 2
+    },
+    {
+      "id": "S08",
+      "release": 1,
+      "deadline": 1,
+      "duration": 1,
+      "gpus": 1,
+      "memory_gb": 20,
+      "priority": 3,
+      "tier": 2
+    }
+  ]
+}

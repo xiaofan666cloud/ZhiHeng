@@ -1,0 +1,12 @@
+﻿item,count,weighted
+unit_mcmf,6,22.0
+unit_bruteforce,6,22.0
+unit_milp,6,22.0
+fixed_interval,6,22.0
+fixed_bruteforce,6,22.0
+tiny_milp,5,17.0
+tiny_bruteforce,5,17.0
+dup_relaxed_arcs,2,
+dup_milp,1,
+gpu_relaxed,2,
+gpu_milp,1,

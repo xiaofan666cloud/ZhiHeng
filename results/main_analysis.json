@@ -1,0 +1,141 @@
+{
+  "row": {
+    "run_id": "main|main|MILP|completion|tier",
+    "experiment": "main",
+    "instance": "main",
+    "scheme": "tier",
+    "algorithm": "MILP",
+    "mode": "completion",
+    "status": "OPTIMAL",
+    "count": 48,
+    "completion_rate": 0.8571428571428571,
+    "weighted": 142.0,
+    "high_priority_rate": 0.8666666666666667,
+    "energy_kwh": 424.7399999999995,
+    "energy_cost": 327.27936692000003,
+    "peak_util": 1.0,
+    "load_cv": 0.19851867738030202,
+    "avg_wait": 1.25,
+    "max_wait": 7.0,
+    "runtime_s": 6.198023699980695,
+    "mip_gap": 4.1158853664132284e-05,
+    "objective": -48141622.72063308,
+    "n_vars": 772,
+    "n_cons": 2939,
+    "upper_count": NaN,
+    "upper_weighted": NaN,
+    "seed": 2027,
+    "checker_ok": true,
+    "note": "",
+    "time_limit_s": 120.0,
+    "timestamp": "2026-12-11 18:40:20"
+  },
+  "checker": {
+    "ok": true,
+    "checks": [
+      {
+        "name": "字段完整性",
+        "passed": true,
+        "detail": "所有记录包含 task/node/start"
+      },
+      {
+        "name": "任务编号合法",
+        "passed": true,
+        "detail": "全部任务编号存在"
+      },
+      {
+        "name": "节点编号合法",
+        "passed": true,
+        "detail": "全部节点编号存在"
+      },
+      {
+        "name": "任务至多一次",
+        "passed": true,
+        "detail": "无重复任务"
+      },
+      {
+        "name": "起始时段为整数",
+        "passed": true,
+        "detail": "全部为整数"
+      },
+      {
+        "name": "起始时段在时域内",
+        "passed": true,
+        "detail": "全部在 [0,T-1]"
+      },
+      {
+        "name": "释放时刻约束",
+        "passed": true,
+        "detail": "全部不早于释放时刻"
+      },
+      {
+        "name": "截止时间约束",
+        "passed": true,
+        "detail": "全部不晚于截止时间"
+      },
+      {
+        "name": "节点可用窗口",
+        "passed": true,
+        "detail": "全部落在节点可用窗口内"
+      },
+      {
+        "name": "单任务 GPU 容量",
+        "passed": true,
+        "detail": "全部任务 GPU 需求不超过节点容量"
+      },
+      {
+        "name": "单任务显存容量",
+        "passed": true,
+        "detail": "全部任务显存需求不超过节点容量"
+      },
+      {
+        "name": "节点 GPU 容量",
+        "passed": true,
+        "detail": "所有节点-时段 GPU 占用不超容量"
+      },
+      {
+        "name": "节点显存容量",
+        "passed": true,
+        "detail": "所有节点-时段显存占用不超容量"
+      },
+      {
+        "name": "连续占用",
+        "passed": true,
+        "detail": "任务在 [start, start+p-1] 连续占用；记录时长与算例一致"
+      }
+    ],
+    "issues": []
+  },
+  "metrics": {
+    "valid": true,
+    "count": 48,
+    "completion_rate": 0.8571428571428571,
+    "weighted": 142.0,
+    "high_priority_rate": 0.8666666666666667,
+    "energy_kwh": 424.7399999999995,
+    "energy_cost": 327.27936692000003,
+    "peak_util": 1.0,
+    "load_cv": 0.19851867738030202,
+    "avg_wait": 1.25,
+    "max_wait": 7.0,
+    "avg_finish_time": 20.333333333333332,
+    "node_load": {
+      "N1-A100x8": 292.0,
+      "N2-A100x8": 184.0,
+      "N3-H800x4": 72.0,
+      "N4-A100x4": 76.0
+    },
+    "node_util": {
+      "N1-A100x8": 0.9125,
+      "N2-A100x8": 0.71875,
+      "N3-H800x4": 0.5625,
+      "N4-A100x4": 0.95
+    },
+    "node_on_hours": {
+      "N1-A100x8": 40.0,
+      "N2-A100x8": 26.0,
+      "N3-H800x4": 28.0,
+      "N4-A100x4": 19.0
+    }
+  }
+}

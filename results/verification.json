@@ -1,0 +1,62 @@
+{
+  "unit": {
+    "n_tasks": 8,
+    "mcmf_count": 6,
+    "mcmf_weighted": 22.0,
+    "mcmf_runtime_s": 0.0008085999870672822,
+    "brute_count": 6,
+    "brute_weighted": 22.0,
+    "brute_runtime_s": 0.0059849999961443245,
+    "milp_count": 6,
+    "milp_weighted": 22.0,
+    "match": true
+  },
+  "fixed_start": {
+    "interval_count": 6,
+    "interval_weighted": 22.0,
+    "brute_count": 6,
+    "brute_weighted": 22.0,
+    "match": true,
+    "starts": {
+      "S01": 1,
+      "S02": 1,
+      "S03": 1,
+      "S04": 2,
+      "S05": 2,
+      "S06": 2,
+      "S07": 2,
+      "S08": 1
+    }
+  },
+  "tiny_milp": {
+    "n_tasks": 5,
+    "milp_count": 5,
+    "milp_weighted": 17.0,
+    "brute_count": 5,
+    "brute_weighted": 17.0,
+    "brute_nodes": 2048,
+    "match": true
+  },
+  "duplicate_counterexample": {
+    "selected_arcs": [
+      [
+        "D1",
+        0
+      ],
+      [
+        "D1",
+        1
+      ]
+    ],
+    "arc_count": 2,
+    "unique_tasks": 1,
+    "milp_count": 1,
+    "description": "同一任务在 start=0 和 start=1 各被流选中一次"
+  },
+  "multi_gpu_counterexample": {
+    "relaxed_count": 2,
+    "milp_count": 1,
+    "n_tasks": 2,
+    "description": "两个 g=2 任务被当作 1 个 GPU 单位，松弛流排入 2 个，真实最多 1 个"
+  }
+}
